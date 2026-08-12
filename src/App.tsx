@@ -99,12 +99,15 @@ function Landing({
     <main>
       <section className="hero">
         <div className="hero-glow" aria-hidden="true" />
+        <div className="hero-logo">
+          <span className="hero-logo-mark">in</span>
+          <span className="hero-logo-word">KinkedIn</span>
+        </div>
         <h1>
-          The professional network that's <span className="accent">honest</span> about it.
+          What's your <span className="accent">corporate kink</span>?
         </h1>
         <p className="hero-sub">
-          Every humble-brag, every "circle back," every 5am hustle post is a confession.
-          Paste your last 3 posts and we'll diagnose your <strong>corporate kink</strong>.
+          Don't be shy. We all have them.
         </p>
       </section>
 
